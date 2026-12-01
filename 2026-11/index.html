@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="report-build" content="20261031231400">
+<title>신논현역점 월간 리포트 (11.1-11.30)</title>
+<style>는 그대로 복사해서 쓴다 (수정 금지).
+  ▸ <body> 안의 블록들은 "필요한 섹션만 골라" 복붙해서 데이터로 채운다.
+  ▸ 블록 종류: [요약카드] [기본섹션] [이미지섹션] [1등뱃지] [순위변동표] [링크목록] [다음달계획]
+  ▸ 색: navy 헤더 + orange(--brand) 강조 + green(--ok) 1등.
+-->
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{지점}} 월간 리포트 ({{기간}})</title>
+<style>
+  :root{
+    --ink:#1c2230; --sub:#6b7280; --line:#e7e9ee; --bg:#f5f6f9;
+    --brand:#ff6b35; --brand-soft:#fff1ea; --navy:#222b45; --ok:#1f9d6b; --ok-soft:#e6f6ee;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:840px;margin:0 auto;padding:0 18px 70px}
+  header{background:linear-gradient(135deg,#2b3556,#222b45);color:#fff;border-radius:0 0 26px 26px;padding:44px 34px 36px;box-shadow:0 12px 30px rgba(34,43,69,.18)}
+  .badge-top{display:inline-block;background:rgba(255,107,53,.22);color:#ffb799;font-weight:700;font-size:13px;letter-spacing:.5px;padding:6px 14px;border-radius:999px;margin-bottom:16px}
+  header h1{font-size:29px;font-weight:800;letter-spacing:-.5px;margin-bottom:8px}
+  header .period{font-size:15px;color:#c5cbe0}
+  .summary{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:24px}
+  .card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:16px 12px;text-align:center}
+  .card .num{font-size:28px;font-weight:800;color:#fff;line-height:1}
+  .card .num small{font-size:14px;color:#aeb6d0;font-weight:600}
+  .card .lbl{font-size:13px;color:#c5cbe0;margin-top:6px}
+  .card .svc{display:inline-block;margin-top:8px;font-size:11px;font-weight:700;background:rgba(255,107,53,.28);color:#ffc8b1;padding:3px 9px;border-radius:999px}
+
+  section{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px 26px;margin-top:16px;box-shadow:0 4px 14px rgba(30,35,60,.04)}
+  .sec-head{display:flex;align-items:center;gap:10px;margin-bottom:8px;flex-wrap:wrap}
+  .sec-head .dot{width:9px;height:9px;border-radius:50%;background:var(--brand)}
+  .sec-head h2{font-size:19px;font-weight:800;letter-spacing:-.3px}
+  .sec-head .count{margin-left:auto;font-size:12.5px;font-weight:700;color:#fff;background:var(--brand);padding:5px 13px;border-radius:999px}
+  .note{color:#3a4254;font-size:14px;margin:2px 0 14px}
+  .note b{color:var(--brand)}
+  .pill-ok{display:inline-block;font-size:12px;font-weight:700;color:var(--ok);background:var(--ok-soft);padding:3px 10px;border-radius:999px;margin-left:4px}
+
+  .rank-badges{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px}
+  .rank-badges .rb{display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:14px;color:var(--ok);background:var(--ok-soft);border:1px solid #bfe8d3;padding:7px 13px;border-radius:10px}
+  .rank-badges .rb .one{background:var(--ok);color:#fff;border-radius:6px;font-size:11px;padding:1px 7px}
+
+  table.rank{width:100%;border-collapse:collapse;margin-top:6px;font-size:13.5px}
+  table.rank th{background:#f4f6f9;color:#46506a;font-weight:700;text-align:left;padding:9px 12px;border-bottom:2px solid var(--line)}
+  table.rank td{padding:9px 12px;border-bottom:1px solid var(--line)}
+  table.rank td.kw{font-weight:700;color:var(--navy)}
+  table.rank .arrow{color:var(--sub)}
+  table.rank .now{font-weight:800}
+  table.rank .now.first{color:var(--ok)}
+  table.rank .now.up{color:var(--brand)}
+  table.rank tr:last-child td{border-bottom:none}
+
+  ul.links{list-style:none;display:flex;flex-direction:column;gap:7px;margin-top:8px}
+  ul.links li{display:flex;align-items:center;gap:10px;background:#fafbfc;border:1px solid var(--line);border-radius:10px;padding:9px 14px;font-size:13.5px}
+  ul.links li::before{content:"▸";color:var(--brand);font-weight:800}
+  ul.links li a{color:#2b62d9;text-decoration:none;word-break:break-all}
+  ul.links li a:hover{text-decoration:underline}
+
+  .imgrow{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:12px}
+  .imgrow.one{grid-template-columns:1fr;max-width:460px}
+  .imgrow.three{grid-template-columns:repeat(3,1fr)}
+  figure{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fafbfc}
+  figure img{width:100%;display:block}
+  figcaption{font-size:12.5px;color:var(--sub);padding:8px 12px;border-top:1px solid var(--line);background:#fff}
+  .plan{display:flex;flex-direction:column;gap:10px}
+  .plan .row{display:flex;gap:12px;align-items:flex-start;font-size:14.5px}
+  .plan .row .k{flex:0 0 96px;font-weight:700;color:var(--navy)}
+  .plan .row .v{color:#374151}
+  footer{text-align:center;color:var(--sub);font-size:13px;margin-top:30px}
+  @media(max-width:640px){.summary{grid-template-columns:repeat(2,1fr)}.imgrow,.imgrow.three{grid-template-columns:1fr}}
+  @media print{
+    body{background:#fff}
+    .wrap{padding-bottom:0}
+    section{break-inside:avoid;box-shadow:none}
+    header{break-inside:avoid;border-radius:0}
+    figure,ul.links li,table.rank tr{break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<header>
+  <span class="badge-top">YOUNG PLACE · 신논현역점</span>
+  <h1>젊은공간 신논현역점 월간 운영 리포트</h1>
+  <div class="period">2026. 11. 1 ~ 11. 30 &nbsp;|&nbsp; 네이버 플레이스 · 블로그 · 클립 통합</div>
+  <div class="summary"><div class="card"><div class="num">6<small>건</small></div><div class="lbl">블로그리뷰</div><div class="svc">계약 4 + 서비스 2</div></div><div class="card"><div class="num">4<small>건</small></div><div class="lbl">예약리뷰</div><div class="svc">계약 3 + 서비스 1</div></div><div class="card"><div class="num">1<small>건</small></div><div class="lbl">클립</div><div class="svc">계약 1건 완료</div></div></div>
+</header>
+<div class="wrap">
+<section>
+  <div class="sec-head"><span class="dot"></span><h2>이번 달 리뷰 링크</h2><span class="count">총 11건</span></div>
+  <p class="note">이번 달 진행한 리뷰·클립입니다. <b>제목을 누르면</b> 원문으로 바로 이동합니다.</p>
+  <h3 style="font-size:15px;margin:14px 0 6px">블로그리뷰 6건</h3><ul class="links"><li><a href="https://blog.naver.com/dlalsrudsecond1234/224462033966" target="_blank" rel="noopener">신논현역고시원 출퇴근 동선부터 방 안 편의시설까지 비교한 젊은공간 신논현역점</a><span style="margin-left:auto;flex-shrink:0;font-size:12px;color:var(--sub)">11.02 · dlalsrudsecond1234</span></li><li><a href="https://blog.naver.com/nemamderoillgijang/224465904063" target="_blank" rel="noopener">신논현역원룸텔 한달살기로 알아본 젊은공간 신논현역점 후기</a><span style="margin-left:auto;flex-shrink:0;font-size:12px;color:var(--sub)">11.05 · nemamderoillgijang</span></li><li><a href="https://blog.naver.com/minjaada/224472710240" target="_blank" rel="noopener">신논현역고시원, 늦은 퇴근에도 생활 리듬 지키기 좋은지 살펴본 젊은공간</a><span style="margin-left:auto;flex-shrink:0;font-size:12px;color:var(--sub)">11.11 · minjaada</span></li><li><a href="https://blog.naver.com/ylangcafe/224485574296" target="_blank" rel="noopener">신논현역고시원: 강남 논현 젊은공간 프리미엄 원룸텔 체험 후기</a><span style="margin-left:auto;flex-shrink:0;font-size:12px;color:var(--sub)">11.21 · ylangcafe</span></li><li><a href="https://blog.naver.com/adgj3164/224493902290" target="_blank" rel="noopener">신논현역원룸텔: 강남 논현 젊은공간에서 누리는 프리미엄 단기 거주 경험</a><span style="margin-left:auto;flex-shrink:0;font-size:12px;color:var(--sub)">11.27 · adgj3164</span></li><li><a href="https://blog.naver.com/qogkdnjs4120/224498794800" target="_blank" rel="noopener">신논현역원룸텔 젊은공간 신논현역점, 방마다 세탁기·건조기, 9번 출구 도보 1분</a><span style="margin-left:auto;flex-shrink:0;font-size:12px;color:var(--sub)">11.30 · qogkdnjs4120</span></li></ul><h3 style="font-size:15px;margin:14px 0 6px">예약리뷰 4건</h3><ul class="links"><li><a href="https://m.place.naver.com/my/63928001b7748251ff12ca6b/reviewfeed?reviewId=6aed8ae5e53a67c295eef328" target="_blank" rel="noopener">예약리뷰 1 · 샘힐7님 리뷰</a><span style="margin-left:auto;flex-shrink:0;font-size:12px;color:var(--sub)">11.6 작성</span></li><li><a href="https://m.place.naver.com/my/61a1688a04927f1d830cd99b/reviewfeed?reviewId=6af43990529ae77783040c89" target="_blank" rel="noopener">예약리뷰 2 · bicoying님 리뷰</a><span style="margin-left:auto;flex-shrink:0;font-size:12px;color:var(--sub)">11.11 작성</span></li><li><a href="https://m.place.naver.com/my/64f136977042bf2b119dbdb7/reviewfeed?reviewId=6b052eb711ec9cb4f88166e1" target="_blank" rel="noopener">예약리뷰 3 · smi****님 리뷰</a><span style="margin-left:auto;flex-shrink:0;font-size:12px;color:var(--sub)">11.24 작성</span></li><li><a href="https://m.place.naver.com/my/682417aa73736e3dcf697e7c/reviewfeed?reviewId=6b06e806352bf75652baecc2" target="_blank" rel="noopener">예약리뷰 4 · 링링일상님 리뷰</a><span style="margin-left:auto;flex-shrink:0;font-size:12px;color:var(--sub)">11.25 작성</span></li></ul><div class="imgrow"><figure><a href="https://m.place.naver.com/my/63928001b7748251ff12ca6b/reviewfeed?reviewId=6aed8ae5e53a67c295eef328" target="_blank" rel="noopener"><img src="images/예약리뷰_1.png" alt=""></a><figcaption>예약리뷰 1 · 샘힐7 · <a href="https://m.place.naver.com/my/63928001b7748251ff12ca6b/reviewfeed?reviewId=6aed8ae5e53a67c295eef328" target="_blank" rel="noopener" style="color:#2b62d9;text-decoration:none">리뷰 보기 ↗</a></figcaption></figure><figure><a href="https://m.place.naver.com/my/61a1688a04927f1d830cd99b/reviewfeed?reviewId=6af43990529ae77783040c89" target="_blank" rel="noopener"><img src="images/예약리뷰_2.png" alt=""></a><figcaption>예약리뷰 2 · bicoying · <a href="https://m.place.naver.com/my/61a1688a04927f1d830cd99b/reviewfeed?reviewId=6af43990529ae77783040c89" target="_blank" rel="noopener" style="color:#2b62d9;text-decoration:none">리뷰 보기 ↗</a></figcaption></figure><figure><a href="https://m.place.naver.com/my/64f136977042bf2b119dbdb7/reviewfeed?reviewId=6b052eb711ec9cb4f88166e1" target="_blank" rel="noopener"><img src="images/예약리뷰_3.png" alt=""></a><figcaption>예약리뷰 3 · smi**** · <a href="https://m.place.naver.com/my/64f136977042bf2b119dbdb7/reviewfeed?reviewId=6b052eb711ec9cb4f88166e1" target="_blank" rel="noopener" style="color:#2b62d9;text-decoration:none">리뷰 보기 ↗</a></figcaption></figure><figure><a href="https://m.place.naver.com/my/682417aa73736e3dcf697e7c/reviewfeed?reviewId=6b06e806352bf75652baecc2" target="_blank" rel="noopener"><img src="images/예약리뷰_4.png" alt=""></a><figcaption>예약리뷰 4 · 링링일상 · <a href="https://m.place.naver.com/my/682417aa73736e3dcf697e7c/reviewfeed?reviewId=6b06e806352bf75652baecc2" target="_blank" rel="noopener" style="color:#2b62d9;text-decoration:none">리뷰 보기 ↗</a></figcaption></figure></div><h3 style="font-size:15px;margin:14px 0 6px">클립 1건</h3><ul class="links"><li><a href="https://m.blog.naver.com/qogkdnjs4120/clip/17007647" target="_blank" rel="noopener">강남 한복판, 캐리어 하나만 들고 입실할 수 있는 풀옵션 원룸</a><span style="margin-left:auto;flex-shrink:0;font-size:12px;color:var(--sub)">11.30</span></li></ul>
+</section><section>
+  <div class="sec-head"><span class="dot"></span><h2>키워드 순위 — 1등 달성</h2><span class="count">플레이스 순위</span></div>
+  <p class="note"><b>신논현역원룸텔 1위</b> 달성. 현재 순위는 캡처 시점(2026-12-01 14:30) 네이버 플레이스 검색(광고 제외) 기준입니다.</p>
+  <div class="rank-badges"><span class="rb"><span class="one" style="background:#1f9d6b;color:#fff;border-radius:6px;font-size:11px;padding:1px 7px;display:inline-block">1위</span> 신논현역원룸텔</span></div>
+  <table class="rank"><thead><tr><th>키워드</th><th>지난달(10월 리포트)</th><th>현재(캡처 기준)</th></tr></thead><tbody><tr><td class="kw">신논현역고시원</td><td>2위</td><td class="now ">2위</td></tr><tr><td class="kw">신논현역원룸텔</td><td>1위</td><td class="now first">1위</td></tr></tbody></table>
+  <div class="imgrow "><figure><img src="images/신논현역고시원_플레이스_2위.png" alt=""><figcaption>‘신논현역고시원’ 검색 — <b>2위</b></figcaption></figure><figure><img src="images/신논현역원룸텔_플레이스_1위.png" alt=""><figcaption>‘신논현역원룸텔’ 검색 — <b>1위</b></figcaption></figure></div>
+</section><section>
+  <div class="sec-head"><span class="dot"></span><h2>블로그 노출</h2><span class="count">노출 8건</span></div>
+  <p class="note">네이버 블로그탭 상위 10위 안에 우리 콘텐츠 8건이 노출되고 있습니다.</p>
+  <ul class="links"><li><b>‘신논현역고시원’ 1위</b> 외 6건</li><li><b>‘신논현역원룸텔’ 1위</b> 외 7건</li></ul>
+  <div class="imgrow three"><figure><img src="images/신논현역고시원_블로그_1위_외6건.png" alt=""><figcaption>‘신논현역고시원’ 검색 — <b>1위 외 6건</b></figcaption></figure><figure><img src="images/신논현역고시원_블로그_1위_외6건_2화면.png" alt=""><figcaption>‘신논현역고시원’ 검색 — <b>1위 외 6건</b></figcaption></figure><figure><img src="images/신논현역고시원_블로그_1위_외6건_3화면.png" alt=""><figcaption>‘신논현역고시원’ 검색 — <b>1위 외 6건</b></figcaption></figure><figure><img src="images/신논현역원룸텔_블로그_1위_외7건.png" alt=""><figcaption>‘신논현역원룸텔’ 검색 — <b>1위 외 7건</b></figcaption></figure><figure><img src="images/신논현역원룸텔_블로그_1위_외7건_2화면.png" alt=""><figcaption>‘신논현역원룸텔’ 검색 — <b>1위 외 7건</b></figcaption></figure><figure><img src="images/신논현역원룸텔_블로그_1위_외7건_3화면.png" alt=""><figcaption>‘신논현역원룸텔’ 검색 — <b>1위 외 7건</b></figcaption></figure></div>
+</section><section>
+  <div class="sec-head"><span class="dot"></span><h2>클립 노출</h2><span class="count">노출 6건</span></div>
+  <p class="note">네이버 클립탭 상위 10위 안에 우리 콘텐츠 6건이 노출되고 있습니다.</p>
+  <ul class="links"><li><b>‘신논현역고시원’ 1위</b> 외 5건</li><li><b>‘신논현역원룸텔’ 1위</b> 외 5건</li></ul>
+  <div class="imgrow "><figure><img src="images/신논현역고시원_클립_1위_외5건.png" alt=""><figcaption>‘신논현역고시원’ 검색 — <b>1위 외 5건</b></figcaption></figure><figure><img src="images/신논현역고시원_클립_1위_외5건_2화면.png" alt=""><figcaption>‘신논현역고시원’ 검색 — <b>1위 외 5건</b></figcaption></figure><figure><img src="images/신논현역고시원_클립_1위_외5건_3화면.png" alt=""><figcaption>‘신논현역고시원’ 검색 — <b>1위 외 5건</b></figcaption></figure><figure><img src="images/신논현역원룸텔_클립_1위_외5건.png" alt=""><figcaption>‘신논현역원룸텔’ 검색 — <b>1위 외 5건</b></figcaption></figure><figure><img src="images/신논현역원룸텔_클립_1위_외5건_2화면.png" alt=""><figcaption>‘신논현역원룸텔’ 검색 — <b>1위 외 5건</b></figcaption></figure></div>
+</section><section>
+  <div class="sec-head"><span class="dot" style="background:var(--navy)"></span><h2>다음 달 계획</h2></div>
+  <div class="plan"><div class="row"><div class="k">계획</div><div class="v">예약리뷰 · 블로그리뷰 · 클립 · 소식 정기 진행, 키워드 순위 관리</div></div>
+</section>
+<footer>YOUNG PLACE 신논현역점 · 월간 운영 리포트 (2026. 11. 1 ~ 11. 30)</footer>
+</div>
+</body>
+</html>
